@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Users og Posts</title>
+    <link rel="stylesheet" href="opgave11.2_users.css" />
+    <script src="opgave11.2_users.js" defer></script>
+  </head>
+  <body>
+    <h1>Bruger Oversigt</h1>
+    <div id="loading">Indlæser brugere...</div>
+    <div id="error"></div>
+
+    <table id="users-table" style="display: none">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Navn</th>
+          <th>Username</th>
+          <th>Email</th>
+          <th>By</th>
+          <th>Firma</th>
+        </tr>
+      </thead>
+      <tbody id="users-tbody"></tbody>
+    </table>
+
+    <div id="posts-section">
+      <h2>Indlæg fra <span id="selected-user-name"></span></h2>
+      <table id="posts-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Titel</th>
+            <th>Indhold</th>
+          </tr>
+        </thead>
+        <tbody id="posts-tbody"></tbody>
+      </table>
+    </div>
+  </body>
+</html>
